@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:src="@drawable/calculator_logo" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Scientific Calculator"
+        android:textColor="#000000"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tv_expr"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="8dp"
+        android:background="#E1F5FE"
+        android:gravity="end|center_vertical"
+        android:maxLines="2"
+        android:paddingEnd="12dp"
+        android:paddingStart="12dp"
+        android:textColor="#455A64"
+        android:textSize="22sp" />
+
+    <TextView
+        android:id="@+id/tv_result"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="#E1F5FE"
+        android:gravity="end|center_vertical"
+        android:maxLines="1"
+        android:paddingEnd="12dp"
+        android:paddingStart="12dp"
+        android:text="0"
+        android:textColor="#000000"
+        android:textSize="38sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <!-- Row 1 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+            <Button android:id="@+id/btn_mode" style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="DEG" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="C" android:backgroundTint="#D32F2F" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="DEL" android:backgroundTint="#D32F2F" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="(" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text=")" />
+        </LinearLayout>
+
+        <!-- Row 2 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="sin" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="cos" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="tan" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="ln" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="log" />
+        </LinearLayout>
+
+        <!-- Row 3 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="asin" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="acos" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="atan" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="exp" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="abs" />
+        </LinearLayout>
+
+        <!-- Row 4 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="sqrt" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="x^2" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="^" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="!" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="%" />
+        </LinearLayout>
+
+        <!-- Row 5 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="7" />
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="8" />
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="9" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="/" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="pi" />
+        </LinearLayout>
+
+        <!-- Row 6 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="4" />
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="5" />
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="6" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="*" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="e" />
+        </LinearLayout>
+
+        <!-- Row 7 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="1" />
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="2" />
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="3" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="-" />
+            <Button style="@style/FuncKey" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="+" />
+        </LinearLayout>
+
+        <!-- Row 8 -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="2" android:layout_margin="2dp" android:onClick="onKey" android:text="0" />
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_margin="2dp" android:onClick="onKey" android:text="." />
+            <Button style="@style/Key" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="2" android:layout_margin="2dp" android:onClick="onKey" android:text="=" android:backgroundTint="#FF9800" android:textSize="22sp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>
